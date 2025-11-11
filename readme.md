@@ -167,27 +167,27 @@ Tabel ini menyimpan data transaksi antara pelanggan dan produk.
 
 #### Create Product
 
-| Tahap       | Deskripsi                                       | Gambar                                                                     |
-| :---------- | :---------------------------------------------- | :------------------------------------------------------------------------- |
-| **Sebelum** | Tampilan sebelum mengisi data.                  | ![Tampilan Sebelum Membuat Produk](dokumentasi/product_create_sebelum.png) |
-| **Proses**  | Tampilan saat proses pengisian data/konfirmasi. | ![Proses Pembuatan Produk](dokumentasi/product_create_proses.png)          |
-| **Sesudah** | Tampilan daftar produk setelah penambahan.      | ![Hasil Pembuatan Produk](dokumentasi/product_create_sesudah.png)          |
+| Tahap       | Deskripsi                                       | Gambar                                                   |
+| :---------- | :---------------------------------------------- | :------------------------------------------------------- |
+| **Sebelum** | Tampilan sebelum mengisi data.                  | ![alt text](/dokumentasi/product%20create%20proses.png)  |
+| **Proses**  | Tampilan saat proses pengisian data/konfirmasi. | ![alt text](/dokumentasi/product%20create%20proses.png)  |
+| **Sesudah** | Tampilan daftar produk setelah penambahan.      | ![alt text](/dokumentasi/product%20create%20sesudah.png) |
 
 #### Edit Product
 
-| Tahap       | Deskripsi                                        | Gambar                                                              |
-| :---------- | :----------------------------------------------- | :------------------------------------------------------------------ |
-| **Sebelum** | Data produk yang akan diubah.                    | ![Data Produk Sebelum Diedit](dokumentasi/product_edit_sebelum.png) |
-| **Proses**  | Tampilan saat proses pengubahan data/konfirmasi. | ![Proses Edit Produk](dokumentasi/product_edit_proses.png)          |
-| **Sesudah** | Tampilan daftar produk setelah perubahan.        | ![Hasil Edit Produk](dokumentasi/product_edit_sesudah.png)          |
+| Tahap       | Deskripsi                                        | Gambar                                                   |
+| :---------- | :----------------------------------------------- | :------------------------------------------------------- |
+| **Sebelum** | Data produk yang akan diubah.                    | ![alt text](/dokumentasi/product%20edit%20sebelum.png)   |
+| **Proses**  | Tampilan saat proses pengubahan data/konfirmasi. | ![alt text](/dokumentasi/product%20edit%20proses.png)    |
+| **Sesudah** | Tampilan daftar produk setelah perubahan.        | ![alt text](/dokumentasi/product%20delete%20sesudah.png) |
 
 #### Delete Product
 
-| Tahap       | Deskripsi                                   | Gambar                                                                 |
-| :---------- | :------------------------------------------ | :--------------------------------------------------------------------- |
-| **Sebelum** | Data produk yang akan dihapus.              | ![Data Produk Sebelum Dihapus](dokumentasi/product_delete_sebelum.png) |
-| **Proses**  | (Biasanya konfirmasi pop-up, jika ada.)     | -                                                                      |
-| **Sesudah** | Tampilan daftar produk setelah penghapusan. | ![Hasil Delete Produk](dokumentasi/product_delete_sesudah.png)         |
+| Tahap       | Deskripsi                                   | Gambar                                                   |
+| :---------- | :------------------------------------------ | :------------------------------------------------------- |
+| **Sebelum** | Data produk yang akan dihapus.              | ![alt text](/dokumentasi/product%20delete%20seblum.png)  |
+| **Proses**  | (Biasanya konfirmasi pop-up, jika ada.)     | -                                                        |
+| **Sesudah** | Tampilan daftar produk setelah penghapusan. | ![alt text](/dokumentasi/product%20delete%20sesudah.png) |
 
 ---
 
@@ -195,27 +195,27 @@ Tabel ini menyimpan data transaksi antara pelanggan dan produk.
 
 #### Create Customer
 
-| Tahap       | Deskripsi                                       | Gambar                                                                         |
-| :---------- | :---------------------------------------------- | :----------------------------------------------------------------------------- |
-| **Sebelum** | Tampilan sebelum mengisi data.                  | ![Tampilan Sebelum Membuat Pelanggan](dokumentasi/customer_create_sebelum.png) |
-| **Proses**  | Tampilan saat proses pengisian data/konfirmasi. | ![Proses Pembuatan Pelanggan](dokumentasi/customer_create_proses.png)          |
-| **Sesudah** | Tampilan daftar pelanggan setelah penambahan.   | ![Hasil Pembuatan Pelanggan](dokumentasi/customer_create_sesudah.png)          |
+| Tahap       | Deskripsi                                       | Gambar                                                    |
+| :---------- | :---------------------------------------------- | :-------------------------------------------------------- |
+| **Sebelum** | Tampilan sebelum mengisi data.                  | ![alt text](/dokumentasi/customer%20create%20sebelum.png) |
+| **Proses**  | Tampilan saat proses pengisian data/konfirmasi. | ![alt text](/dokumentasi/customer%20create%20proses.png)  |
+| **Sesudah** | Tampilan daftar pelanggan setelah penambahan.   | ![alt text](/dokumentasi/customer%20create%20sesudah.png) |
 
 #### Edit Customer
 
-| Tahap       | Deskripsi                                        | Gambar                                                                  |
-| :---------- | :----------------------------------------------- | :---------------------------------------------------------------------- |
-| **Sebelum** | Data pelanggan yang akan diubah.                 | ![Data Pelanggan Sebelum Diedit](dokumentasi/customer_edit_sebelum.png) |
-| **Proses**  | Tampilan saat proses pengubahan data/konfirmasi. | ![Proses Edit Pelanggan](dokumentasi/customer_edit_proses.png)          |
-| **Sesudah** | Tampilan daftar pelanggan setelah perubahan.     | ![Hasil Edit Pelanggan](dokumentasi/customer_edit_sesudah.png)          |
+| Tahap       | Deskripsi                                        | Gambar                                                    |
+| :---------- | :----------------------------------------------- | :-------------------------------------------------------- |
+| **Sebelum** | Data pelanggan yang akan diubah.                 | ![alt text](/dokumentasi/customer%20create%20sesudah.png) |
+| **Proses**  | Tampilan saat proses pengubahan data/konfirmasi. | ![alt text](/dokumentasi/customer%20edit%20proses.png)    |
+| **Sesudah** | Tampilan daftar pelanggan setelah perubahan.     | ![alt text](/dokumentasi/customer%20edit%20sesudah.png)   |
 
 #### Delete Customer
 
-| Tahap       | Deskripsi                                      | Gambar                                                                     |
-| :---------- | :--------------------------------------------- | :------------------------------------------------------------------------- |
-| **Sebelum** | Data pelanggan yang akan dihapus.              | ![Data Pelanggan Sebelum Dihapus](dokumentasi/customer_delete_sebelum.png) |
-| **Proses**  | (Biasanya konfirmasi pop-up, jika ada.)        | -                                                                          |
-| **Sesudah** | Tampilan daftar pelanggan setelah penghapusan. | ![Hasil Delete Pelanggan](dokumentasi/customer_delete_sesudah.png)         |
+| Tahap       | Deskripsi                                      | Gambar                                                    |
+| :---------- | :--------------------------------------------- | :-------------------------------------------------------- |
+| **Sebelum** | Data pelanggan yang akan dihapus.              | ![alt text](/dokumentasi/customer%20edit%20sesudah.png)   |
+| **Proses**  | (Biasanya konfirmasi pop-up, jika ada.)        | -                                                         |
+| **Sesudah** | Tampilan daftar pelanggan setelah penghapusan. | ![alt text](/dokumentasi/customer%20delete%20sesudah.png) |
 
 ---
 
@@ -223,27 +223,27 @@ Tabel ini menyimpan data transaksi antara pelanggan dan produk.
 
 #### Create Transaction
 
-| Tahap       | Deskripsi                                       | Gambar                                                                            |
-| :---------- | :---------------------------------------------- | :-------------------------------------------------------------------------------- |
-| **Sebelum** | Tampilan sebelum mengisi data.                  | ![Tampilan Sebelum Membuat Transaksi](dokumentasi/create_transaction_sebelum.png) |
-| **Proses**  | Tampilan saat proses pengisian data/konfirmasi. | ![Proses Pembuatan Transaksi](dokumentasi/create_transaction_proses.png)          |
-| **Sesudah** | Tampilan daftar transaksi setelah penambahan.   | ![Hasil Pembuatan Transaksi](dokumentasi/create_transaction_sesudah.png)          |
+| Tahap       | Deskripsi                                       | Gambar                                                       |
+| :---------- | :---------------------------------------------- | :----------------------------------------------------------- |
+| **Sebelum** | Tampilan sebelum mengisi data.                  | ![alt text](/dokumentasi/create%20transaction%20sebelum.png) |
+| **Proses**  | Tampilan saat proses pengisian data/konfirmasi. | ![alt text](/dokumentasi/create%20transaction%20proses.png)  |
+| **Sesudah** | Tampilan daftar transaksi setelah penambahan.   | ![alt text](/dokumentasi/create%20transaction%20sesudah.png) |
 
 #### Edit Transaction
 
-| Tahap       | Deskripsi                                        | Gambar                                                                     |
-| :---------- | :----------------------------------------------- | :------------------------------------------------------------------------- |
-| **Sebelum** | Data transaksi yang akan diubah.                 | ![Data Transaksi Sebelum Diedit](dokumentasi/edit_transaction_sebelum.png) |
-| **Proses**  | Tampilan saat proses pengubahan data/konfirmasi. | ![Proses Edit Transaksi](dokumentasi/edit_transaction_proses.png)          |
-| **Sesudah** | Tampilan daftar transaksi setelah perubahan.     | ![Hasil Edit Transaksi](dokumentasi/edit_transaction_sesudah.png)          |
+| Tahap       | Deskripsi                                        | Gambar                                                     |
+| :---------- | :----------------------------------------------- | :--------------------------------------------------------- |
+| **Sebelum** | Data transaksi yang akan diubah.                 | ![alt text](/dokumentasi/edit%20transaction%20sebelum.png) |
+| **Proses**  | Tampilan saat proses pengubahan data/konfirmasi. | ![alt text](/dokumentasi/edit%20transaction%20proses.png)  |
+| **Sesudah** | Tampilan daftar transaksi setelah perubahan.     | ![alt text](/dokumentasi/edit%20transaction%20sesudah.png) |
 
 #### Delete Transaction
 
-| Tahap       | Deskripsi                                      | Gambar                                                                        |
-| :---------- | :--------------------------------------------- | :---------------------------------------------------------------------------- |
-| **Sebelum** | Data transaksi yang akan dihapus.              | ![Data Transaksi Sebelum Dihapus](dokumentasi/delete_transaction_sebelum.png) |
-| **Proses**  | (Biasanya konfirmasi pop-up, jika ada.)        | -                                                                             |
-| **Sesudah** | Tampilan daftar transaksi setelah penghapusan. | ![Hasil Delete Transaksi](dokumentasi/delete_transaction_sesudah.png)         |
+| Tahap       | Deskripsi                                      | Gambar                                                       |
+| :---------- | :--------------------------------------------- | :----------------------------------------------------------- |
+| **Sebelum** | Data transaksi yang akan dihapus.              | ![alt text](/dokumentasi/delete%20transaction%20sebelum.png) |
+| **Proses**  | (Biasanya konfirmasi pop-up, jika ada.)        | -                                                            |
+| **Sesudah** | Tampilan daftar transaksi setelah penghapusan. | ![alt text](/dokumentasi/delete%20transaction%20sesudah.png) |
 
 ```
 
