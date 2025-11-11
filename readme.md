@@ -1,4 +1,3 @@
-```
 # Tugas Praktikum 7 - Desain Pemrograman Berorientasi Objek (TP7DPBO2425C1)
 
 Saya **Mochamamd Azka Basria** dengan NIM **2405170** mengerjakan Tugas Praktikum 7 dalam mata kuliah **Desain Pemrograman Berorientasi Objek** untuk keberkahan-Nya maka saya tidak akan melakukan kecurangan seperti yang telah dispesifikasikan. Aamiin.
@@ -9,19 +8,22 @@ _Repository_ ini merupakan implementasi **konsep OOP (Object-Oriented Programmin
 
 ## Fitur Utama
 
-### **Produk**
-- Menambahkan data produk baru (Create)
-- Melihat daftar produk (Read)
-- Mengubah data produk (Update)
-- Menghapus data produk (Delete)
+### Product (CRUD)
 
-### **Pelanggan**
+- Menambahkan data produk baru (**C**reate)
+- Melihat daftar produk (**R**ead)
+- Mengubah data produk (**U**pdate)
+- Menghapus data produk (**D**elete)
+
+### Customer (CRUD)
+
 - Menambahkan data pelanggan baru
 - Melihat seluruh pelanggan
 - Mengubah data pelanggan
 - Menghapus pelanggan
 
-### **Transaksi**
+### Transaction (CRUD)
+
 - Mencatat transaksi baru antara pelanggan dan produk
 - Menampilkan daftar transaksi dengan nama pelanggan & produk
 - Mengubah status transaksi
@@ -33,7 +35,7 @@ _Repository_ ini merupakan implementasi **konsep OOP (Object-Oriented Programmin
 
 - **Class & Object:** Setiap entitas (`Product`, `Customer`, `Transaction`) dibuat sebagai kelas mandiri dengan properti dan metode CRUD.
 - **Encapsulation:** Atribut disimpan sebagai variabel anggota dan diakses melalui metode.
-- **Database Handling via Class:** Kelas `Database` bertanggung jawab atas koneksi menggunakan PDO dan *prepared statement*.
+- **Database Handling via Class:** Kelas `Database` bertanggung jawab atas koneksi menggunakan PDO dan _prepared statement_.
 - **Prepared Statement:** Seluruh query database dijalankan secara aman dengan parameter binding untuk mencegah SQL Injection.
 - **Modular Folder Structure:** Pemisahan antara file `config`, `class`, dan `view` untuk menjaga keteraturan program.
 
@@ -56,24 +58,24 @@ TP7DPBO2425C1/
 ├── view/
 │ ├── product/
 │ │ ├── product.php
-│ │ ├── product_create.php
-│ │ ├── product_edit.php
+│ │ ├── product\_create.php
+│ │ └── product\_edit.php
 │ │
 │ ├── customer/
 │ │ ├── customer.php
-│ │ ├── customer_create.php
-│ │ ├── customer_edit.php
+│ │ ├── customer\_create.php
+│ │ └── customer\_edit.php
 │ │
 │ └── transaction/
 │ ├── transaction.php
-│ ├── transaction_create.php
-│ ├── transaction_edit.php
+│ ├── transaction\_create.php
+│ └── transaction\_edit.php
 │
 ├── index.php
-├── toko_elektronik_db.sql
+├── toko\_elektronik\_db.sql
 └── README.md
 
-````
+```
 
 ---
 
@@ -81,156 +83,168 @@ TP7DPBO2425C1/
 
 Nama Database: **toko_elektronik_db**
 
-**1. Tabel `customers`**
+### 1. Tabel `customers`
+
 Tabel ini menyimpan data pelanggan toko elektronik.
-Kolom yang digunakan:
 
-* `id` : tipe **INT**, sebagai primary key dan auto increment.
-* `name` : tipe **VARCHAR(100)**, menyimpan nama pelanggan.
-* `email` : tipe **VARCHAR(100)**, wajib unik untuk setiap pelanggan.
-* `phone` : tipe **VARCHAR(20)**, nomor telepon pelanggan.
-* `address` : tipe **TEXT**, menyimpan alamat lengkap pelanggan.
-* `created_at` : tipe **TIMESTAMP**, mencatat waktu data dibuat secara otomatis.
+| Kolom        | Tipe Data        | Keterangan                         |
+| :----------- | :--------------- | :--------------------------------- |
+| `id`         | **INT**          | Primary key, Auto Increment.       |
+| `name`       | **VARCHAR(100)** | Nama pelanggan.                    |
+| `email`      | **VARCHAR(100)** | Wajib unik.                        |
+| `phone`      | **VARCHAR(20)**  | Nomor telepon pelanggan.           |
+| `address`    | **TEXT**         | Alamat lengkap pelanggan.          |
+| `created_at` | **TIMESTAMP**    | Waktu data dibuat secara otomatis. |
 
----
+### 2. Tabel `products`
 
-**2. Tabel `products`**
 Tabel ini digunakan untuk menyimpan data produk elektronik yang dijual.
-Kolom yang digunakan:
 
-* `id` : tipe **INT**, sebagai primary key dan auto increment.
-* `name` : tipe **VARCHAR(150)**, menyimpan nama produk.
-* `category` : tipe **VARCHAR(100)**, menyimpan kategori produk (misalnya Laptop, Aksesoris, Monitor).
-* `price` : tipe **DECIMAL(12,2)**, menyimpan harga produk.
-* `stock` : tipe **INT**, jumlah stok barang yang tersedia.
-* `created_at` : tipe **TIMESTAMP**, mencatat waktu penambahan data.
+| Kolom        | Tipe Data         | Keterangan                                    |
+| :----------- | :---------------- | :-------------------------------------------- |
+| `id`         | **INT**           | Primary key, Auto Increment.                  |
+| `name`       | **VARCHAR(150)**  | Nama produk.                                  |
+| `category`   | **VARCHAR(100)**  | Kategori produk (misalnya Laptop, Aksesoris). |
+| `price`      | **DECIMAL(12,2)** | Harga produk.                                 |
+| `stock`      | **INT**           | Jumlah stok barang yang tersedia.             |
+| `created_at` | **TIMESTAMP**     | Waktu penambahan data.                        |
+
+### 3. Tabel `transactions`
+
+Tabel ini menyimpan data transaksi antara pelanggan dan produk.
+
+| Kolom              | Tipe Data                                | Keterangan                   |
+| :----------------- | :--------------------------------------- | :--------------------------- |
+| `id`               | **INT**                                  | Primary key, Auto Increment. |
+| `customer_id`      | **INT**                                  | Relasi ke tabel `customers`. |
+| `product_id`       | **INT**                                  | Relasi ke tabel `products`.  |
+| `quantity`         | **INT**                                  | Jumlah produk yang dibeli.   |
+| `total_price`      | **DECIMAL(12,2)**                        | Total harga transaksi.       |
+| `transaction_date` | **DATETIME**                             | Waktu transaksi dilakukan.   |
+| `status`           | **ENUM('pending', 'paid', 'cancelled')** | Status pembayaran transaksi. |
 
 ---
 
-**3. Tabel `transactions`**
-Tabel ini menyimpan data transaksi antara pelanggan dan produk.
-Kolom yang digunakan:
+## Relasi Antar Tabel
 
-* `id` : tipe **INT**, sebagai primary key dan auto increment.
-* `customer_id` : tipe **INT**, relasi ke tabel `customers`.
-* `product_id` : tipe **INT**, relasi ke tabel `products`.
-* `quantity` : tipe **INT**, jumlah produk yang dibeli.
-* `total_price` : tipe **DECIMAL(12,2)**, menyimpan total harga transaksi.
-* `transaction_date` : tipe **DATETIME**, waktu transaksi dilakukan.
-* `status` : tipe **ENUM('pending', 'paid', 'cancelled')**, status pembayaran transaksi.
-
-Relasi antar tabel:
-
-* `transactions.customer_id` → `customers.id`
-* `transactions.product_id` → `products.id`
+- `transactions.customer_id` → `customers.id` (Foreign Key)
+- `transactions.product_id` → `products.id` (Foreign Key)
 
 ---
 
 ## Alur Program
 
-1. **Pengguna membuka halaman utama (`index.php`).**
-2. Sistem menampilkan menu navigasi untuk mengakses halaman `Produk`, `Pelanggan`, dan `Transaksi`.
-3. Pada setiap halaman, pengguna dapat melakukan operasi CRUD lengkap.
-4. Semua data disimpan ke dalam database MySQL melalui class OOP.
-5. Desain menggunakan **Tailwind CSS (CDN)** untuk tampilan modern, responsif, dan konsisten di seluruh halaman.
+1.  **Pengguna membuka halaman utama (`index.php`).**
+2.  Sistem menampilkan menu navigasi untuk mengakses halaman `Produk`, `Pelanggan`, dan `Transaksi`.
+3.  Pada setiap halaman, pengguna dapat melakukan operasi CRUD lengkap.
+4.  Semua data disimpan ke dalam database MySQL melalui class OOP.
+5.  Desain menggunakan **Tailwind CSS (CDN)** untuk tampilan modern, responsif, dan konsisten di seluruh halaman.
 
 ---
 
 ## Instalasi dan Menjalankan Program
 
-1. Pastikan XAMPP berjalan (Apache dan MySQL aktif).
-2. Clone repository ini ke dalam folder `htdocs`:
-   ```bash
-   git clone https://github.com/USERNAME/TP7DPBO2425C1.git
-````
-
-3. Buat database baru di phpMyAdmin dengan nama:
-
-   ```
-   toko_elektronik_db
-   ```
-
-4. Import file **`toko_elektronik_db.sql`** yang terdapat di folder utama.
-5. Jalankan aplikasi melalui browser:
-
-   ```
-   http://localhost/TP7DPBO2425C1/
-   ```
+1.  Pastikan XAMPP berjalan (Apache dan MySQL aktif).
+2.  Clone repository ini ke dalam folder `htdocs`:
+    ```bash
+    git clone [https://github.com/USERNAME/TP7DPBO2425C1.git](https://github.com/USERNAME/TP7DPBO2425C1.git)
+    ```
+3.  Buat database baru di phpMyAdmin dengan nama:
+    ```
+    toko_elektronik_db
+    ```
+4.  Import file **`toko_elektronik_db.sql`** yang terdapat di folder utama.
+5.  Jalankan aplikasi melalui browser:
+    ```
+    http://localhost/TP7DPBO2425C1/
+    ```
 
 ---
 
 ## Dokumentasi CRUD
 
-### Dokumentasi Product
+### 1. Produk
 
-1. Product:
+#### Create Product
 
-- Create Product:
-  Sebelum:
-  ![alt text](/dokumentasi/product%20create%20proses.png)
-  Proses:
-  ![alt text](/dokumentasi/product%20create%20proses.png)
-  Sesudah:
-  ![alt text](/dokumentasi/product%20create%20sesudah.png)
+| Tahap       | Deskripsi                                       | Gambar                                                                     |
+| :---------- | :---------------------------------------------- | :------------------------------------------------------------------------- |
+| **Sebelum** | Tampilan sebelum mengisi data.                  | ![Tampilan Sebelum Membuat Produk](dokumentasi/product_create_sebelum.png) |
+| **Proses**  | Tampilan saat proses pengisian data/konfirmasi. | ![Proses Pembuatan Produk](dokumentasi/product_create_proses.png)          |
+| **Sesudah** | Tampilan daftar produk setelah penambahan.      | ![Hasil Pembuatan Produk](dokumentasi/product_create_sesudah.png)          |
 
-- Edit Product:
-  Sebelum:
-  ![alt text](/dokumentasi/product%20edit%20sebelum.png)
-  Proses:
-  ![alt text](/dokumentasi/product%20edit%20proses.png)
-  Sesudah:
-  ![alt text](/dokumentasi/product%20delete%20sesudah.png)
+#### Edit Product
 
-- Delete Product:
-  Sebelum:
-  ![alt text](/dokumentasi/product%20delete%20seblum.png)
-  Proses:
-  ![alt text](/dokumentasi/product%20delete%20sesudah.png)
+| Tahap       | Deskripsi                                        | Gambar                                                              |
+| :---------- | :----------------------------------------------- | :------------------------------------------------------------------ |
+| **Sebelum** | Data produk yang akan diubah.                    | ![Data Produk Sebelum Diedit](dokumentasi/product_edit_sebelum.png) |
+| **Proses**  | Tampilan saat proses pengubahan data/konfirmasi. | ![Proses Edit Produk](dokumentasi/product_edit_proses.png)          |
+| **Sesudah** | Tampilan daftar produk setelah perubahan.        | ![Hasil Edit Produk](dokumentasi/product_edit_sesudah.png)          |
 
-2. Customer:
+#### Delete Product
 
-- Create Customer:
-  Sebelum:
-  ![alt text](/dokumentasi/customer%20create%20sebelum.png)
-  Proses:
-  ![alt text](/dokumentasi/customer%20create%20proses.png)
-  Sesudah:
-  ![alt text](/dokumentasi/customer%20create%20sesudah.png)
+| Tahap       | Deskripsi                                   | Gambar                                                                 |
+| :---------- | :------------------------------------------ | :--------------------------------------------------------------------- |
+| **Sebelum** | Data produk yang akan dihapus.              | ![Data Produk Sebelum Dihapus](dokumentasi/product_delete_sebelum.png) |
+| **Proses**  | (Biasanya konfirmasi pop-up, jika ada.)     | -                                                                      |
+| **Sesudah** | Tampilan daftar produk setelah penghapusan. | ![Hasil Delete Produk](dokumentasi/product_delete_sesudah.png)         |
 
-- Edit Customer:
-  Sebelum:
-  ![alt text](/dokumentasi/customer%20create%20sesudah.png)
-  Proses:
-  ![alt text](/dokumentasi/customer%20edit%20proses.png)
-  Sesudah:
-  ![alt text](/dokumentasi/customer%20edit%20sesudah.png)
+---
 
-- Delete Customer:
-  Sebelum:
-  ![alt text](/dokumentasi/customer%20edit%20sesudah.png)
-  Proses:
-  ![alt text](/dokumentasi/customer%20delete%20sesudah.png)
+### 2. Pelanggan
 
-3. Transaction:
+#### Create Customer
 
-- Create Transaction:
-  Sebelum:
-  ![alt text](/dokumentasi/create%20transaction%20sebelum.png)
-  Proses:
-  ![alt text](/dokumentasi/create%20transaction%20proses.png)
-  Sesudah:
-  ![alt text](/dokumentasi/create%20transaction%20sesudah.png)
+| Tahap       | Deskripsi                                       | Gambar                                                                         |
+| :---------- | :---------------------------------------------- | :----------------------------------------------------------------------------- |
+| **Sebelum** | Tampilan sebelum mengisi data.                  | ![Tampilan Sebelum Membuat Pelanggan](dokumentasi/customer_create_sebelum.png) |
+| **Proses**  | Tampilan saat proses pengisian data/konfirmasi. | ![Proses Pembuatan Pelanggan](dokumentasi/customer_create_proses.png)          |
+| **Sesudah** | Tampilan daftar pelanggan setelah penambahan.   | ![Hasil Pembuatan Pelanggan](dokumentasi/customer_create_sesudah.png)          |
 
-- Edit Transaction:
-  Sebelum:
-  ![alt text](/dokumentasi/edit%20transaction%20sebelum.png)
-  Proses:
-  ![alt text](/dokumentasi/edit%20transaction%20proses.png)
-  Sesudah:
-  ![alt text](/dokumentasi/edit%20transaction%20sesudah.png)
+#### Edit Customer
 
-- Delete Transaction:
-  Sebelum:
-  ![alt text](/dokumentasi/delete%20transaction%20sebelum.png)
-  Proses:
-  ![alt text](/dokumentasi/delete%20transaction%20sesudah.png)
+| Tahap       | Deskripsi                                        | Gambar                                                                  |
+| :---------- | :----------------------------------------------- | :---------------------------------------------------------------------- |
+| **Sebelum** | Data pelanggan yang akan diubah.                 | ![Data Pelanggan Sebelum Diedit](dokumentasi/customer_edit_sebelum.png) |
+| **Proses**  | Tampilan saat proses pengubahan data/konfirmasi. | ![Proses Edit Pelanggan](dokumentasi/customer_edit_proses.png)          |
+| **Sesudah** | Tampilan daftar pelanggan setelah perubahan.     | ![Hasil Edit Pelanggan](dokumentasi/customer_edit_sesudah.png)          |
+
+#### Delete Customer
+
+| Tahap       | Deskripsi                                      | Gambar                                                                     |
+| :---------- | :--------------------------------------------- | :------------------------------------------------------------------------- |
+| **Sebelum** | Data pelanggan yang akan dihapus.              | ![Data Pelanggan Sebelum Dihapus](dokumentasi/customer_delete_sebelum.png) |
+| **Proses**  | (Biasanya konfirmasi pop-up, jika ada.)        | -                                                                          |
+| **Sesudah** | Tampilan daftar pelanggan setelah penghapusan. | ![Hasil Delete Pelanggan](dokumentasi/customer_delete_sesudah.png)         |
+
+---
+
+### 3. Transaksi
+
+#### Create Transaction
+
+| Tahap       | Deskripsi                                       | Gambar                                                                            |
+| :---------- | :---------------------------------------------- | :-------------------------------------------------------------------------------- |
+| **Sebelum** | Tampilan sebelum mengisi data.                  | ![Tampilan Sebelum Membuat Transaksi](dokumentasi/create_transaction_sebelum.png) |
+| **Proses**  | Tampilan saat proses pengisian data/konfirmasi. | ![Proses Pembuatan Transaksi](dokumentasi/create_transaction_proses.png)          |
+| **Sesudah** | Tampilan daftar transaksi setelah penambahan.   | ![Hasil Pembuatan Transaksi](dokumentasi/create_transaction_sesudah.png)          |
+
+#### Edit Transaction
+
+| Tahap       | Deskripsi                                        | Gambar                                                                     |
+| :---------- | :----------------------------------------------- | :------------------------------------------------------------------------- |
+| **Sebelum** | Data transaksi yang akan diubah.                 | ![Data Transaksi Sebelum Diedit](dokumentasi/edit_transaction_sebelum.png) |
+| **Proses**  | Tampilan saat proses pengubahan data/konfirmasi. | ![Proses Edit Transaksi](dokumentasi/edit_transaction_proses.png)          |
+| **Sesudah** | Tampilan daftar transaksi setelah perubahan.     | ![Hasil Edit Transaksi](dokumentasi/edit_transaction_sesudah.png)          |
+
+#### Delete Transaction
+
+| Tahap       | Deskripsi                                      | Gambar                                                                        |
+| :---------- | :--------------------------------------------- | :---------------------------------------------------------------------------- |
+| **Sebelum** | Data transaksi yang akan dihapus.              | ![Data Transaksi Sebelum Dihapus](dokumentasi/delete_transaction_sebelum.png) |
+| **Proses**  | (Biasanya konfirmasi pop-up, jika ada.)        | -                                                                             |
+| **Sesudah** | Tampilan daftar transaksi setelah penghapusan. | ![Hasil Delete Transaksi](dokumentasi/delete_transaction_sesudah.png)         |
+
+```
+
+```
