@@ -186,7 +186,7 @@ Tabel ini menyimpan data transaksi antara pelanggan dan produk.
 | Tahap       | Deskripsi                                   | Gambar                                                   |
 | :---------- | :------------------------------------------ | :------------------------------------------------------- |
 | **Sebelum** | Data produk yang akan dihapus.              | ![alt text](/dokumentasi/product%20delete%20seblum.png)  |
-| **Proses**  | (Biasanya konfirmasi pop-up, jika ada.)     | -                                                        |
+| **Proses**  | -                                           | -                                                        |
 | **Sesudah** | Tampilan daftar produk setelah penghapusan. | ![alt text](/dokumentasi/product%20delete%20sesudah.png) |
 
 ---
@@ -214,7 +214,7 @@ Tabel ini menyimpan data transaksi antara pelanggan dan produk.
 | Tahap       | Deskripsi                                      | Gambar                                                    |
 | :---------- | :--------------------------------------------- | :-------------------------------------------------------- |
 | **Sebelum** | Data pelanggan yang akan dihapus.              | ![alt text](/dokumentasi/customer%20edit%20sesudah.png)   |
-| **Proses**  | (Biasanya konfirmasi pop-up, jika ada.)        | -                                                         |
+| **Proses**  | -                                              | -                                                         |
 | **Sesudah** | Tampilan daftar pelanggan setelah penghapusan. | ![alt text](/dokumentasi/customer%20delete%20sesudah.png) |
 
 ---
@@ -242,7 +242,7 @@ Tabel ini menyimpan data transaksi antara pelanggan dan produk.
 | Tahap       | Deskripsi                                      | Gambar                                                       |
 | :---------- | :--------------------------------------------- | :----------------------------------------------------------- |
 | **Sebelum** | Data transaksi yang akan dihapus.              | ![alt text](/dokumentasi/delete%20transaction%20sebelum.png) |
-| **Proses**  | (Biasanya konfirmasi pop-up, jika ada.)        | -                                                            |
+| **Proses**  | -                                              | -                                                            |
 | **Sesudah** | Tampilan daftar transaksi setelah penghapusan. | ![alt text](/dokumentasi/delete%20transaction%20sesudah.png) |
 
 ```
